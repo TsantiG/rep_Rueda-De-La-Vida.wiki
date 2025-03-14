@@ -1,11 +1,17 @@
 📌 Índice de la Wiki
 
 📖 [Introducción](https://github.com/TsantiG/rep_Rueda-De-La-Vida/wiki/_new#introducci%C3%B3n)
+
 🚀 [Instalación y Configuración](https://github.com/TsantiG/rep_Rueda-De-La-Vida/wiki/_new#instalaci%C3%B3n-y-configuraci%C3%B3n)
+
 ⚙️ [Estructura del Proyecto](https://github.com/TsantiG/rep_Rueda-De-La-Vida/wiki/_new#estructura-del-proyecto)
+
 🛠 [Guía de Uso](https://github.com/TsantiG/rep_Rueda-De-La-Vida/wiki/_new#gu%C3%ADa-de-uso)
+
 📊 [Características del Proyecto](https://github.com/TsantiG/rep_Rueda-De-La-Vida/wiki/_new#caracter%C3%ADsticas-del-proyecto)
+
 🤝 [Contribuciones](https://github.com/TsantiG/rep_Rueda-De-La-Vida/wiki/_new#contribuciones)
+
 📄 [Licencia](https://github.com/TsantiG/rep_Rueda-De-La-Vida/wiki/_new#licencia)
 
 
