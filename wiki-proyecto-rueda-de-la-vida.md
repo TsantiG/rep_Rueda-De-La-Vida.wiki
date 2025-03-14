@@ -19,7 +19,7 @@
 
 Este proyecto es una aplicación web desarrollada en **Python y Flask** que permite analizar datos de empleados segun encuestas hechas a los mismos y visualizar información relevante por medio de graficas.  
 
-.[IMPORTANT].
+IMPORTANT
 Este proyecto está desarrollado por un equipo de cuatro personas y utiliza GitHub para la colaboración
 
 
@@ -82,7 +82,7 @@ ruedaVida/
 └── README.md # Este archivo
 
 
-.[TIP].
+TIP
 Si necesitas modificar la interfaz, edita los archivos en la carpeta templates/.
 
 
@@ -95,7 +95,7 @@ Si necesitas modificar la interfaz, edita los archivos en la carpeta templates/.
 
 📸 Ejemplo de la Interfaz
 
-.[CAUTION].
+CAUTION
 Asegúrate de que los archivos CSV tengan el formato correcto antes de subirlos.
 
 📊 Características del Proyecto
@@ -105,7 +105,7 @@ Asegúrate de que los archivos CSV tengan el formato correcto antes de subirlos.
 ✅ Interfaz intuitiva basada en Bootstrap.
 ✅ Uso de Flask como backend.
 
-.[WARNING].
+WARNING
 Los archivos subidos no deben superar los 10 MB.
 
 🤝 Contribuciones
