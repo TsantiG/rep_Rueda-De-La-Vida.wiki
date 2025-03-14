@@ -122,9 +122,9 @@ Este proyecto está bajo la licencia MIT, lo que permite su uso y modificación 
 👨‍💻 Equipo de desarrollo:
 
 🚀 [Juan David Suarez](https://github.com/jdsuarez)
-🚀 [Dayan Berrio Toro](https://github.com/DayanBerrioToro)
-🚀 [ Andres Felipe Monsalve](https://github.com/nombre3)
-🚀 [Santiago Gallego Gutierrez](https://github.com/TsantiG)
+🏍️ [Dayan Berrio Toro](https://github.com/DayanBerrioToro)
+🚲 [ Andres Felipe Monsalve](https://github.com/nombre3)
+🦽 [Santiago Gallego Gutierrez](https://github.com/TsantiG)
 
 
 
