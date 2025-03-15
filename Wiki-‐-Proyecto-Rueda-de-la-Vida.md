@@ -15,12 +15,12 @@ Bienvenido a la documentación oficial del proyecto **RuedaVida**. Aquí encontr
 ---
 
 ## 📂 **Índice**  
-1. [[Requisitos e Instalación](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-requisitos-e-instalacion)](#-requisitos-e-instalacion)
-2. [[Estructura del Proyecto](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-estructura-del-proyecto)](#-estructura-del-proyecto)
-3. [[Uso del Proyecto](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-uso-del-proyecto)](#-uso-del-proyecto)
-4. [[Explicación del Código](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-explicacion-del-codigo)](#-explicacion-del-codigo)
-5. [[Licencia](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-licencia)](#-licencia)
-6. [[Contribuciones](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-contribuciones)](#-contribuciones)
+1. [[Requisitos e Instalación](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-requisitos-e-instalacion)]
+2. [[Estructura del Proyecto](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-estructura-del-proyecto)]
+3. [[Uso del Proyecto](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-uso-del-proyecto)]
+4. [[Explicación del Código](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-explicacion-del-codigo)]
+5. [[Licencia](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-licencia)]
+6. [[Contribuciones](https://chatgpt.com/c/67d3821a-bb5c-8002-9b98-be0849515e6d#-contribuciones)]
 
 ---
 
@@ -112,19 +112,28 @@ def dashboard():
 
 ### 🔹 **Modelo de conexión a la base de datos en `config.py`**  
 ```python
-import MySQLdb
+import os
+from dotenv import load_dotenv
 
+load_dotenv()
 
-# Cargar configuraciones
-app.config.from_object('config.Config')
-
-# Inicializar la conexión a MySQL
-mysql = MySQL(app)
+class Config:
+    SECRET_KEY = os.environ.get('SECRET_KEY') or 'tu_clave_secreta_dificil_de_adivinar'
+    
+    # Configuración de la base de datos MySQL
+    MYSQL_HOST = os.environ.get('MYSQL_HOST') or 'localhost'
+    MYSQL_USER = os.environ.get('MYSQL_USER') or 'root'
+    MYSQL_PASSWORD = os.environ.get('MYSQL_PASSWORD') or ''
+    MYSQL_DB = os.environ.get('MYSQL_DB') or 'rueda_vida'
+    MYSQL_CURSORCLASS = 'DictCursor'
+    
+    # Otras configuraciones
+    UPLOAD_FOLDER = os.path.join('static', 'uploads')
+    MAX_CONTENT_LENGTH = 16 * 1024 * 1024  # 16MB max
 
 ```
 🔹 **Explicación**: requirements.txt.
-
-  # aqui se encuentran los versionamientos de todas las bibliotecas utilizadas.
+> aqui se encuentran los versionamientos de todas las bibliotecas utilizadas.
 
 ---
 
