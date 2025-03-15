@@ -10,7 +10,7 @@ Bienvenido a la documentación oficial del proyecto **RuedaVida**. Aquí encontr
 🔹 **Lenguaje principal**: Python  
 🔹 **Framework**: Flask  
 🔹 **Base de datos**: MySQL  
-🔹 **Interfaz**: HTML + Bootstrap  
+🔹 **Interfaz**: HTML + Bootstrap + css + js
 
 ---
 
@@ -99,8 +99,10 @@ rep_Rueda-De-La-Vida/
 ## 🖥 **Explicación del Código**  
 *(Sección para agregar detalles del código, puedes ir llenándola con explicaciones más técnicas.)*  
 
-### 🔹 **Controladores en `app.py`**  
+### 🔹 **Controladores en `app.py`** ejemplo.  
 ```python
+
+ # todo el back se encuenta en este archivo principal.
 @app.route("/dashboard")
 def dashboard():
     datos = obtener_datos()
@@ -112,17 +114,22 @@ def dashboard():
 ```python
 import MySQLdb
 
-def conectar_bd():
-    return MySQLdb.connect(host='localhost', user='root', passwd='', db='ruedavida')
-```
-🔹 **Explicación**: Abre una conexión a la base de datos MySQL.  
 
-*(Puedes agregar más explicaciones de funciones clave de tu código aquí.)*  
+# Cargar configuraciones
+app.config.from_object('config.Config')
+
+# Inicializar la conexión a MySQL
+mysql = MySQL(app)
+
+```
+🔹 **Explicación**: requirements.txt.
+
+  # aqui se encuentran los versionamientos de todas las bibliotecas utilizadas.
 
 ---
 
 ## 📄 **Licencia**  
-Este proyecto está bajo la **Licencia Apache 2.0**. Para más detalles, consulta el archivo `LICENSE.txt` en el repositorio.
+Este proyecto está bajo la **Licencia Apache 2.0**. Para más detalles, consulta el archivo `LICENSE` en la wiki.
 
 ---
 
